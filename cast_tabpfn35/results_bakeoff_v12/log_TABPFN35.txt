@@ -1,0 +1,3 @@
+TABPFN35 UTS done 318 s
+TABPFN35 YS done 171 s
+TABPFN35 EL done 208 s
